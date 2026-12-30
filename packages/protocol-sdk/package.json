@@ -1,0 +1,17 @@
+{
+  "name": "@assurance/protocol-sdk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "viem": "2.58.14",
+    "zod": "4.6.7",
+    "@assurance/contract-abis": "workspace:*",
+    "@assurance/chain-config": "workspace:*",
+    "@assurance/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

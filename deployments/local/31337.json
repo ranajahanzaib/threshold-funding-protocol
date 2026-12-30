@@ -1,0 +1,11 @@
+{
+  "chainId": 31337,
+  "factory": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+  "mockUSDC": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "transactionHash": "0xbbc95785831bf10c5d6e5f8121fa9786b2db6b7059b0b217a7524cc206e4fcc2",
+  "block": 2,
+  "compiler": "0.8.39",
+  "bytecodeHash": "0xee9b10e95ebcb08bbb3d7d4fbf71711b714190f261706c37db245475d56d9976",
+  "creationBytecodeHash": "0x498ef33259b62df800c6d23ab4d4011533d05b421398eae82f72164b3411215b",
+  "abiVersion": "1"
+}
