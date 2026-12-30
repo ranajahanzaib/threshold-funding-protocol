@@ -1,46 +1,36 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions to Assurance are welcome. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Install Node.js 22, pnpm 12.3.4 and Foundry 1.11.0. Install dependencies and start the local application.
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```sh
+pnpm install --frozen-lockfile
+bash scripts/dev-local.sh
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+The local environment uses an isolated Anvil chain and test funds. See the [README](README.md) for configuration and testnet deployment details.
 
-   ```bash
-   git checkout -b feature-name
-   ```
+## Checks
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+Run the relevant checks before opening a pull request.
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+```sh
+forge fmt --check contracts/src contracts/test contracts/script
+forge test
+node scripts/check-abis.mjs
+pnpm --filter @assurance/web lint
+pnpm typecheck
+pnpm --filter @assurance/web test
+pnpm build
+```
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+Browser tests run against a disposable local chain with `bash scripts/test-browser.sh`. They require Chromium and Foundry on the command path. Run `bash scripts/scan-secrets.sh` with Gitleaks installed to check the worktree and Git history.
 
-6. **Push Changes**: Push your changes to your fork:
+## Pull requests
 
-   ```bash
-   git push origin feature-name
-   ```
+Describe the change, its motivation and the checks performed. Include tests for behavior changes and update documentation when interfaces change. Changes to custody or settlement logic should explain their effect on accounting invariants and security assumptions.
 
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Report vulnerabilities privately using the [security policy](SECURITY.md).

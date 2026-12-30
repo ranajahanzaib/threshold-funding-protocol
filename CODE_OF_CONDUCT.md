@@ -58,9 +58,10 @@ representative at an online or offline event.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-[INSERT CONTACT METHOD].
+Report abusive, harassing, or otherwise unacceptable behavior privately to a
+repository administrator using the contact information on their GitHub profile.
+If no private contact is listed, use the private reporting channel described in
+the security policy and identify the report as a conduct concern.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the
