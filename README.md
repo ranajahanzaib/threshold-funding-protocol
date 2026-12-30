@@ -21,7 +21,7 @@ The screenshots show the application running against a local Anvil chain with fi
 
 ## Local development
 
-Install Node.js 22, pnpm 12.3.4 and Foundry 1.11.0. Then run
+Install Node.js 22, pnpm 12.31.0 and Foundry 1.11.0. Then run
 
 ```sh
 pnpm install --frozen-lockfile

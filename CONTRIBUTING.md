@@ -4,7 +4,7 @@ Contributions to Assurance are welcome. Please follow the [Code of Conduct](CODE
 
 ## Development
 
-Install Node.js 22, pnpm 12.3.4 and Foundry 1.11.0. Install dependencies and start the local application.
+Install Node.js 22, pnpm 12.31.0 and Foundry 1.11.0. Install dependencies and start the local application.
 
 ```sh
 pnpm install --frozen-lockfile
